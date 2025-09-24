@@ -1,0 +1,158 @@
+:root {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Inter, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #29046e 0%, #0b1a2a 100%);
+  color: #e6eef8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.app {
+  width: 100%;
+  max-width: 980px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: inherit;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.board {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  padding: 18px;
+}
+
+.jar {
+  width: 92px;
+  height: 280px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(0, 0, 0, 0.12));
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  padding: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.04);
+  position: relative;
+}
+
+.jar.empty {
+  opacity: 0.9;
+}
+
+.tube {
+  width: 64px;
+  height: 260px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.02);
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  padding: 8px;
+  overflow: hidden;
+}
+
+.slot {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  margin: 6px 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ball {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  box-shadow: inset 0 -6px 10px rgba(0, 0, 0, 0.25), 0 6px 14px rgba(0, 0, 0, 0.35);
+  transition: transform 0.12s;
+}
+
+.jar.selected {
+  outline: 3px solid rgba(96, 165, 250, 0.22);
+  transform: translateY(-4px);
+}
+
+.hud {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.msg {
+  opacity: 0.9;
+}
+
+footer {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(230, 238, 248, 0.65);
+}
+
+@media (max-width: 720px) {
+  .board {
+    flex-wrap: wrap;
+  }
+  .jar {
+    width: 80px;
+    height: 180px;
+  }
+  .tube {
+    height: 160px;
+  }
+  .ball {
+    width: 36px;
+    height: 36px;
+  }
+  .slot {
+    height: 36px;
+    width: 36px;
+  }
+}

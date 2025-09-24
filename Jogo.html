@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Joguinho - Potes e Bolinhas</title>
+  <link rel="stylesheet" href="cor.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Joguinho: Potes e Bolinhas (clique pra jogar)</h1>
+      <div class="controls hud">
+        <div class="msg" id="moves">Jogadas: 0</div>
+        <button id="undo">Desfazer</button>
+        <button id="shuffle">Embaralhar</button>
+        <button id="new">Novo jogo</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="board" id="board"></div>
+    </main>
+
+    <footer>
+      Clique num pote para pegar a bolinha de cima. Depois clique em outro pote para colocar — 
+      só pode colocar se o pote estiver vazio ou a cor for igual à de cima. 
+      Objetivo: separar por cores.
+    </footer>
+  </div>
+
+  <script src="Tubo.js"></script>
+</body>
+</html>
